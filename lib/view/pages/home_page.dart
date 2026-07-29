@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:project/view%20model/providers/home_provider.dart';
 import 'package:project/view/theme/custom_colors.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:project/view/theme/frostedGlass.dart';
 
 class HomePage extends StatefulWidget {
@@ -26,18 +25,26 @@ class _HomePageState extends State<HomePage> {
 
   Future<void> _loadData() async {
     await homeProvider.getHomeData();
+    setState(() {
+    });
   }
 
   Future<void> _popularData() async {
     await homeProvider.getPopular();
+    setState(() {
+    });
   }
 
   Future<void> _topRatedData() async {
     await homeProvider.getTopRated();
+    setState(() {
+    });  
   }
 
   Future<void> _upcomingData() async {
     await homeProvider.getUpcoming();
+    setState(() {
+    });
   }
 
   Widget moviesSection(List<dynamic> movies, double height, double width) {
@@ -120,9 +127,9 @@ class _HomePageState extends State<HomePage> {
     final topRated = homeProvider.topRatedList;
     final upcoming = homeProvider.upcomingList;
 
-    if (movies.isEmpty ||
-        popular.isEmpty ||
-        topRated.isEmpty ||
+    if (movies.isEmpty &&
+        popular.isEmpty &&
+        topRated.isEmpty &&
         upcoming.isEmpty) {
       return const Center(
         child: Text("No movies found", style: TextStyle(color: Colors.white)),

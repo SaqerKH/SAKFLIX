@@ -25,7 +25,6 @@ class HomeProvider extends ChangeNotifier {
     isLoadingToGetData = true;
     notifyListeners();
     homeList = await nowPlayingApi.fetchApi();
-    log(homeList.toString());
     isLoadingToGetData = false;
     notifyListeners();
   }

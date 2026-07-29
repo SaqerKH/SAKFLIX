@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:project/view/pages/home_page.dart';
+import 'package:project/view/pages/search_page.dart';
 import 'package:project/view/theme/custom_colors.dart';
 
 class NavigationPage extends StatefulWidget {
@@ -49,7 +50,7 @@ class _NavigationPageState extends State<NavigationPage> {
           }),
         ],
       ),
-      body: HomePage(),
+      body: _btmNavIndex == 0 ? HomePage(): _btmNavIndex == 1? SearchPage():Container(),
     );
   }
 }
