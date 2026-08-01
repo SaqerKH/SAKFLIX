@@ -17,7 +17,7 @@ class Frostedglass extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ClipRRect(
-      borderRadius: BorderRadiusGeometry.vertical(bottom: Radius.circular(5)),
+      borderRadius: BorderRadiusGeometry.vertical(bottom: Radius.circular(0)),
       child: Container(
         width: theWidth,
         height: theHeight,
@@ -25,7 +25,7 @@ class Frostedglass extends StatelessWidget {
         child: Stack(
           children: [
             BackdropFilter(
-              filter: ImageFilter.blur(sigmaX: 4, sigmaY: 4),
+              filter: ImageFilter.blur(sigmaX: 8, sigmaY: 8),
               child: Container(),
             ),
             Container(
@@ -33,7 +33,7 @@ class Frostedglass extends StatelessWidget {
                 gradient: LinearGradient(
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
-                  colors: [Colors.black.withValues(alpha: 0.20), Colors.black.withValues(alpha: 0.10)],
+                  colors: [Colors.black.withValues(alpha: 0.30), Colors.black.withValues(alpha: 0.20)],
                 ),
               ),
             ),

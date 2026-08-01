@@ -5,4 +5,6 @@ class CustomColors {
   static Color backgroundColor = Color(0xff16161C);
   static Color white = Colors.white;
   static Color black = Colors.black;
+  static Color searchBar = Color.fromARGB(255, 31, 31, 40);
+  
 }

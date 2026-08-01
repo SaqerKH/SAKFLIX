@@ -3,6 +3,7 @@ import 'package:carousel_slider/carousel_slider.dart';
 import 'package:project/view%20model/providers/home_provider.dart';
 import 'package:project/view/theme/custom_colors.dart';
 import 'package:project/view/theme/frostedGlass.dart';
+import 'package:project/view/theme/poster_card.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -60,25 +61,7 @@ class _HomePageState extends State<HomePage> {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Card(
-                child: Container(
-                  decoration: BoxDecoration(
-                    image: DecorationImage(
-                      image: movie.posterPath != null
-                          ? NetworkImage(
-                              "https://image.tmdb.org/t/p/w500${movie.posterPath}",
-                            )
-                          : AssetImage("images/placeholder.png"),
-                      fit: BoxFit.cover,
-                    ),
-                    borderRadius: BorderRadiusDirectional.circular(10),
-                    boxShadow: [BoxShadow(blurRadius: 10, spreadRadius: -5)],
-                    color: Colors.black,
-                  ),
-                  width: width / 3,
-                  height: height / 5,
-                ),
-              ),
+              PosterCard(movie: movie, height: height, width: width),
               Container(
                 margin: EdgeInsets.only(left: 10),
                 width: width / 4,

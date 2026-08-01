@@ -31,6 +31,10 @@ class _NavigationPageState extends State<NavigationPage> {
         selectedItemColor: CustomColors.red,
         onTap: (value) => setState(() {
           _btmNavIndex = value;
+         // if(value == 1){
+           // showSearch(context: context, delegate: SearchPage());
+           // _btmNavIndex = 0;
+          //}
         }),
         currentIndex: _btmNavIndex,
         items: [
@@ -50,7 +54,7 @@ class _NavigationPageState extends State<NavigationPage> {
           }),
         ],
       ),
-      body: _btmNavIndex == 0 ? HomePage(): _btmNavIndex == 1? SearchPage():Container(),
+      body: _btmNavIndex == 0 ? HomePage():MyPage(),
     );
   }
 }
