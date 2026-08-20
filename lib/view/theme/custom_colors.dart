@@ -6,5 +6,6 @@ class CustomColors {
   static Color white = Colors.white;
   static Color black = Colors.black;
   static Color searchBar = Color.fromARGB(255, 31, 31, 40);
+  static Color grey = Colors.grey;
   
 }

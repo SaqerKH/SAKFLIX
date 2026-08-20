@@ -9,7 +9,9 @@ class SearchProvider extends ChangeNotifier{
 
   Future<void> getResults(String? query) async{
     notifyListeners();
+    print(query);
     searchResultList = await searchApi.fetchApi(query);
+    print(searchResultList);
     notifyListeners();
   }
 }

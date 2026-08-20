@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:project/view/pages/home_page.dart';
+import 'package:project/view/pages/profile_page.dart';
 import 'package:project/view/pages/search_page.dart';
 import 'package:project/view/theme/custom_colors.dart';
+
+import 'favorites_page.dart';
 
 class NavigationPage extends StatefulWidget {
   const NavigationPage({super.key});
@@ -54,7 +57,7 @@ class _NavigationPageState extends State<NavigationPage> {
           }),
         ],
       ),
-      body: _btmNavIndex == 0 ? HomePage():MyPage(),
+      body: _btmNavIndex == 0 ? HomePage(): _btmNavIndex == 1 ? MyPage(): _btmNavIndex == 2 ? FavoritesPage() : ProfilePage() ,
     );
   }
 }
